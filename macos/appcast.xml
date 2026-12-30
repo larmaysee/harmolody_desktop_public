@@ -1,13 +1,19 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
 --><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
-  <channel>
-    <title>Harmolody for macOS</title>
-    <link>https://github.com/larmaysee/harmolody_desktop_public/releases</link>
-    <description>Stable updates for Harmolody on macOS.</description>
-    <sparkle:bundleIdentifier>io.codibyte.harmolody.harmolodyApp</sparkle:bundleIdentifier>
-  </channel>
+    <channel>
+        <title>Harmolody</title>
+        <sparkle:bundleIdentifier>io.codibyte.harmolody.harmolodyApp</sparkle:bundleIdentifier>
+        <item>
+            <title>1.2.0</title>
+            <pubDate>Wed, 30 Dec 2026 23:43:01 +0630</pubDate>
+            <sparkle:version>135</sparkle:version>
+            <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/larmaysee/harmolody_desktop_public/releases/download/macos-135/Harmolody-macos-135.zip" length="44189135" type="application/octet-stream" sparkle:edSignature="jXbcP9ohm+0IGVfxmc6YyrcPyoJbjeeDuKRaw1RvKiDPLj7oS3leVKjdcEnXveYTs6ro+qCqp1uqG5OUnUf9BQ=="></enclosure>
+        </item>
+    </channel>
 </rss><!-- sparkle-signatures:
-edSignature: PTQvI1gFbizebvaRIH4C+hCvFYlYKOQKfUZPs5Nadl+clHN1kko6ViPfk6i4q14OY+6YEWyswQBBI51Q+KHzAw==
-length: 691
+edSignature: keJQui8sl+SjnVUGFUIGVFP93GR0KgoGroDvjuxmx7NrM9kmNq8TnoS2434l+Cwp5YCpI85s00vUMqeiagGADA==
+length: 1166
 -->
